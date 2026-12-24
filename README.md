@@ -10,4 +10,4 @@ $\text{\color{#5C6F63}                       }$
 
 $\text{\color{#5C6F63}                       }$
 
-$\text{\color{#5C6F63}                      c+h always ᛝ i block freely! ㅤ ㅤ𝄢 }$
+$\text{\color{#5C6F63}                      c+h alwaysㅤᛝㅤi block freely! ㅤ ㅤ𝄢 }$
